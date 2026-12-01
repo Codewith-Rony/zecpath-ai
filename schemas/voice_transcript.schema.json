@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://zecpath.ai/schemas/voice_transcript.schema.json",
+  "title": "Zecpath AI Voice Transcript Entry",
+  "description": "A single utterance spoken by the candidate or AI interviewer during a screening session.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "transcript_id",
+    "session_id",
+    "candidate_id",
+    "job_id",
+    "question_id",
+    "speaker",
+    "message_type",
+    "transcript",
+    "timestamp",
+    "confidence",
+    "sequence_number"
+  ],
+  "properties": {
+    "transcript_id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Unique identifier for this utterance."
+    },
+    "session_id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Identifier of the screening session containing this utterance."
+    },
+    "candidate_id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Identifier of the candidate participating in the session."
+    },
+    "job_id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Identifier of the job for which the candidate is being screened."
+    },
+    "question_id": {
+      "type": ["string", "null"],
+      "description": "Question-bank identifier from Day 22. Null for session-level utterances not tied to a particular question."
+    },
+    "speaker": {
+      "type": "string",
+      "enum": ["ai_interviewer", "candidate"]
+    },
+    "message_type": {
+      "type": "string",
+      "enum": ["question", "answer", "follow_up", "clarification", "greeting", "closing", "system_notice"]
+    },
+    "transcript": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["raw_text", "normalized_text", "language"],
+      "properties": {
+        "raw_text": {
+          "type": "string",
+          "description": "Verbatim text returned by speech recognition or entered as text."
+        },
+        "normalized_text": {
+          "type": ["string", "null"],
+          "description": "Cleaned text for downstream AI processing. Null until normalization is performed."
+        },
+        "language": {
+          "type": "string",
+          "pattern": "^[a-z]{2,3}(-[A-Za-z0-9]{2,8})*$",
+          "description": "BCP 47 language tag, such as en, en-IN, or ml-IN."
+        }
+      }
+    },
+    "timestamp": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["recorded_at", "started_at", "ended_at"],
+      "properties": {
+        "recorded_at": {
+          "type": "string",
+          "format": "date-time",
+          "description": "UTC time when this transcript entry was persisted."
+        },
+        "started_at": {
+          "type": "string",
+          "format": "date-time",
+          "description": "UTC time when the utterance began."
+        },
+        "ended_at": {
+          "type": "string",
+          "format": "date-time",
+          "description": "UTC time when the utterance ended."
+        }
+      }
+    },
+    "confidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["score", "source", "model"],
+      "properties": {
+        "score": {
+          "type": ["number", "null"],
+          "minimum": 0,
+          "maximum": 1,
+          "description": "Speech-to-text confidence from 0 to 1. Null when the transcription provider does not expose a confidence score."
+        },
+        "source": {
+          "type": "string",
+          "enum": ["speech_recognition", "manual_transcription", "unknown"]
+        },
+        "model": {
+          "type": ["string", "null"],
+          "description": "Speech recognition model identifier, when available."
+        }
+      }
+    },
+    "sequence_number": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "One-based order of this utterance within the screening session."
+    },
+    "audio_reference": {
+      "type": ["string", "null"],
+      "description": "Optional secure storage reference for the audio segment. Do not embed raw audio or public URLs in this record."
+    }
+  }
+}

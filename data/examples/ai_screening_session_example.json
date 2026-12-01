@@ -1,0 +1,41 @@
+
+{
+  "schema_version": "1.0.0",
+  "session_id": "SES_000001",
+  "candidate_id": "CAN_000001",
+  "job_id": "JOB_000001",
+  "job_role": "Python Developer",
+  "status": "completed",
+  "language": "en-IN",
+  "created_at": "2026-11-24T09:00:00Z",
+  "started_at": "2026-11-24T09:00:10Z",
+  "ended_at": "2026-11-24T09:05:30Z",
+  "updated_at": "2026-11-24T09:05:30Z",
+  "question_interactions": [
+    {
+      "interaction_id": "INT_000001",
+      "question_id": "PY_INT_001",
+      "question_text_snapshot": "Could you briefly introduce yourself and describe your interest in the Python Developer role?",
+      "category": "introduction",
+      "sequence_number": 1,
+      "mandatory": true,
+      "status": "answered",
+      "asked_at": "2026-11-24T09:00:15Z",
+      "answered_at": "2026-11-24T09:00:45Z",
+      "transcript_ids": [
+        "TRN_000001",
+        "TRN_000002"
+      ],
+      "structured_answer": {
+  "extraction_status": "completed",
+  "value": "Two years of Python experience and API development.",
+  "confidence": 0.94,
+  "model": "example-extraction-model"
+}
+    }
+  ],
+  "transcript_entry_ids": [
+    "TRN_000001",
+    "TRN_000002"
+  ]
+}

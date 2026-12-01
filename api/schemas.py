@@ -30,3 +30,8 @@ class ShortlistingRequest(BaseModel):
     thresholds: ShortlistingThresholds = Field(
         default_factory=ShortlistingThresholds
     )
+
+
+class EligibilityRequest(BaseModel):
+    candidate_report: dict
+    candidate_profile: Optional[dict] = None

@@ -1,0 +1,233 @@
+[
+  {
+    "template_id": "TPL_TECH_EXP_01",
+    "category": "technical",
+    "description": "Template for asking years of production experience with a specific technology",
+    "template_text": "How many years of production experience do you have utilizing {skill}?",
+    "parameters": [
+      "skill"
+    ],
+    "parameter_descriptions": {
+      "skill": "Target programming language, library, database, or tool (e.g. Python, Docker, PostgreSQL)"
+    },
+    "question_type": "number_years",
+    "is_knockout": false,
+    "allow_knockout_configuration": true
+  },
+  {
+    "template_id": "TPL_TECH_PROJECT_01",
+    "category": "technical",
+    "description": "Template for architectural and problem-solving evaluation using a framework or technology",
+    "template_text": "Can you describe a complex system or feature that you built primarily using {framework} and how you handled scalability?",
+    "parameters": [
+      "framework"
+    ],
+    "parameter_descriptions": {
+      "framework": "Primary web/system framework (e.g. FastAPI, Django, React, PyTorch)"
+    },
+    "question_type": "open_ended",
+    "is_knockout": false,
+    "allow_knockout_configuration": false
+  },
+  {
+    "template_id": "TPL_EXP_ROLE_01",
+    "category": "experience",
+    "description": "Template for verifying candidate domain experience in a specific role title",
+    "template_text": "How many years of full-time professional experience do you have working in a {role} role?",
+    "parameters": [
+      "role"
+    ],
+    "parameter_descriptions": {
+      "role": "Target job title (e.g. Python Developer, AI Engineer, HR Executive)"
+    },
+    "question_type": "number_years",
+    "is_knockout": false,
+    "allow_knockout_configuration": true
+  },
+  {
+    "template_id": "TPL_LOC_AVAIL_01",
+    "category": "location",
+    "description": "Template for assessing willingness to work in or relocate to a specific office location",
+    "template_text": "This position is based in {location}. Are you willing to work from or relocate to {location} on a {work_model} basis?",
+    "parameters": [
+      "location",
+      "work_model"
+    ],
+    "parameter_descriptions": {
+      "location": "City, office, or geographic region (e.g. Bangalore, Kochi, Hybrid/On-site)",
+      "work_model": "Working arrangement (e.g. full-time on-site, hybrid, remote)"
+    },
+    "question_type": "boolean",
+    "is_knockout": false,
+    "allow_knockout_configuration": true
+  },
+  {
+    "template_id": "TPL_SAL_BUDGET_01",
+    "category": "compensation",
+    "description": "Template for confirming candidate alignment with budgeted compensation range",
+    "template_text": "The budget allocated for the {role} position is up to {budget}. Does this range align with your expectations?",
+    "parameters": [
+      "role",
+      "budget"
+    ],
+    "parameter_descriptions": {
+      "role": "Target role designation",
+      "budget": "Maximum budgeted salary or compensation band (e.g. ₹12 LPA, $90,000/year)"
+    },
+    "question_type": "boolean",
+    "is_knockout": false,
+    "allow_knockout_configuration": false
+  },
+  {
+    "template_id": "TPL_INTRO_ROLE_01",
+    "category": "introduction",
+    "description": "Template for ice-breaker candidate introduction and company motivation",
+    "template_text": "Could you briefly introduce yourself and share what excites you about the {role} position at {company}?",
+    "parameters": [
+      "role",
+      "company"
+    ],
+    "parameter_descriptions": {
+      "role": "Title of the vacancy",
+      "company": "Hiring organization or client name"
+    },
+    "question_type": "open_ended",
+    "is_knockout": false,
+    "allow_knockout_configuration": false
+  },
+  {
+    "template_id": "TPL_EDU_DEGREE_01",
+    "category": "education",
+    "description": "Template for verifying relevant degree or credential in a target study field",
+    "template_text": "Do you hold a degree or accredited qualification in {field_of_study} or a closely related discipline?",
+    "parameters": [
+      "field_of_study"
+    ],
+    "parameter_descriptions": {
+      "field_of_study": "Academic discipline or major (e.g. Computer Science, Data Science, Human Resources)"
+    },
+    "question_type": "boolean",
+    "is_knockout": false,
+    "allow_knockout_configuration": true,
+    "knockout_policy": "Recruiter-configured knockout only: Knockout evaluation is disabled by default (false). It must only be activated when a recruiter explicitly marks a degree as an absolute mandatory requirement for a job requisition."
+  },
+  {
+    "template_id": "TPL_EDU_LEVEL_01",
+    "category": "education",
+    "description": "Template for identifying candidate's highest completed level of education",
+    "template_text": "What is your highest completed educational qualification relevant to the {role} role?",
+    "parameters": [
+      "role"
+    ],
+    "parameter_descriptions": {
+      "role": "Target job role"
+    },
+    "question_type": "single_choice",
+    "is_knockout": false,
+    "allow_knockout_configuration": false
+  },
+  {
+    "template_id": "TPL_AVAIL_NOTICE_01",
+    "category": "availability",
+    "description": "Template for capturing contractual notice period duration in days",
+    "template_text": "What is your official notice period duration with your current employer (in days)?",
+    "parameters": [],
+    "parameter_descriptions": {},
+    "question_type": "numeric",
+    "is_knockout": false,
+    "allow_knockout_configuration": true,
+    "unit": "days"
+  },
+  {
+    "template_id": "TPL_COMP_EXPECT_01",
+    "category": "compensation",
+    "description": "Template for soliciting candidate expected salary range",
+    "template_text": "What is your target gross annual salary expectation for this {role} position?",
+    "parameters": [
+      "role"
+    ],
+    "parameter_descriptions": {
+      "role": "Target role designation"
+    },
+    "question_type": "salary_range",
+    "is_knockout": false,
+    "allow_knockout_configuration": false
+  },
+  {
+    "template_id": "TPL_AUTH_LEGAL_01",
+    "category": "work_authorization",
+    "description": "Template for verifying statutory legal authorization to work in the hiring country",
+    "template_text": "Are you legally authorized to work in {country}?",
+    "parameters": [
+      "country"
+    ],
+    "parameter_descriptions": {
+      "country": "Country where the position is located (e.g. India, United States, United Kingdom)"
+    },
+    "question_type": "boolean",
+    "is_knockout": false,
+    "allow_knockout_configuration": true,
+    "knockout_policy": "Optional knockout: Only active if configured as a mandatory knockout criteria for the job."
+  },
+  {
+    "template_id": "TPL_BEH_CONFLICT_01",
+    "category": "behavioral",
+    "description": "Template for behavioral conflict resolution with stakeholders",
+    "template_text": "Can you describe a situation where you had a disagreement with a {stakeholder_type} and how you achieved alignment?",
+    "parameters": [
+      "stakeholder_type"
+    ],
+    "parameter_descriptions": {
+      "stakeholder_type": "Stakeholder role (e.g. product manager, engineering peer, executive leader)"
+    },
+    "question_type": "open_ended",
+    "is_knockout": false,
+    "allow_knockout_configuration": false
+  },
+  {
+    "template_id": "TPL_BEH_PRESSURE_01",
+    "category": "behavioral",
+    "description": "Template for behavioral deadline management under pressure",
+    "template_text": "Tell us about a time you faced tight deadlines or unexpected roadblocks during a {project_type}. How did you prioritize deliverables?",
+    "parameters": [
+      "project_type"
+    ],
+    "parameter_descriptions": {
+      "project_type": "Type of undertaking (e.g. production release, data migration, campus hiring drive)"
+    },
+    "question_type": "open_ended",
+    "is_knockout": false,
+    "allow_knockout_configuration": false
+  },
+  {
+    "template_id": "TPL_VISA_SPONSOR_01",
+    "category": "work_authorization",
+    "description": "Template for identifying current or future visa sponsorship requirements separately from legal work authorization",
+    "template_text": "Will you now or in the future require employment visa sponsorship to work in {country}?",
+    "parameters": [
+      "country"
+    ],
+    "parameter_descriptions": {
+      "country": "Country where the position is located (e.g. India, United States, United Kingdom)"
+    },
+    "question_type": "boolean",
+    "is_knockout": false,
+    "allow_knockout_configuration": true,
+    "knockout_policy": "Optional knockout: Recruiter may configure sponsorship restrictions as a knockout filter where company policy precludes visa sponsorship."
+  },
+  {
+    "template_id": "TPL_AVAIL_JOIN_DATE_01",
+    "category": "availability",
+    "description": "Template for confirming earliest joining date or commitment to join within a target window",
+    "template_text": "If an offer is extended, can you commit to joining our team by {target_joining_date}?",
+    "parameters": [
+      "target_joining_date"
+    ],
+    "parameter_descriptions": {
+      "target_joining_date": "Target start date or date string (e.g. 1st December 2026, within 30 days)"
+    },
+    "question_type": "boolean",
+    "is_knockout": false,
+    "allow_knockout_configuration": true
+  }
+]

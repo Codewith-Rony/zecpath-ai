@@ -24,6 +24,10 @@ from api.job_manager import create_job, update_job, get_job
 from scoring.candidate_pipeline import process_candidates
 from utils.logger import logger
 
+from api.schemas import EligibilityRequest
+from eligibility.eligibility_engine import evaluate_candidate
+from eligibility.schemas import CandidateEligibilityResult
+
 app = FastAPI(
     title="Zecpath AI - ATS API",
     description="REST API for resume parsing, candidate scoring, and shortlisting.",
@@ -382,6 +386,33 @@ def shortlist_candidates_api(request: ShortlistingRequest):
 
     except ValueError as error:
         logger.warning("Shortlisting validation failed: %s", error)
+        raise HTTPException(
+            status_code=422,
+            detail=str(error)
+        )
+
+
+@app.post(
+    "/api/v1/eligibility/evaluate",
+    response_model=CandidateEligibilityResult
+)
+def evaluate_candidate_eligibility(request: EligibilityRequest):
+
+    try:
+        result = evaluate_candidate(
+            candidate_report=request.candidate_report,
+            candidate_profile=request.candidate_profile
+        )
+
+        logger.info(
+            "Eligibility evaluated for candidate: %s | Decision: %s",
+            result.candidate_name,
+            result.eligibility_status
+        )
+
+        return result
+
+    except (ValueError, FileNotFoundError) as error:
         raise HTTPException(
             status_code=422,
             detail=str(error)

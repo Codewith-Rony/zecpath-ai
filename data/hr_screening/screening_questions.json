@@ -1,0 +1,1536 @@
+{
+  "dataset_name": "Zecpath AI HR Screening Question Bank",
+  "dataset_version": "1.3.0",
+  "description": "Standardized, multilingual-ready English HR screening question bank with canonical category taxonomy, job-configurable knockout flags, separated notice period and joining date items, structured salary schemas, and comprehensive HR domain coverage.",
+  "supported_roles": [
+    "AI Engineer",
+    "HR Business Partner",
+    "HR Executive",
+    "Python Developer",
+    "Software Developer",
+    "General"
+  ],
+  "supported_categories": [
+    "introduction",
+    "education",
+    "experience",
+    "technical",
+    "location",
+    "compensation",
+    "availability",
+    "behavioral",
+    "work_authorization"
+  ],
+  "questions": [
+    {
+      "question_id": "PY_INT_001",
+      "role": [
+        "Python Developer"
+      ],
+      "category": "introduction",
+      "question_text": "Could you briefly introduce yourself and describe your interest in the Python Developer role?",
+      "expected_answer_type": "open_ended",
+      "mandatory": true,
+      "is_knockout": false,
+      "allow_knockout_configuration": false,
+      "scoring_importance": "low",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "api",
+        "introduction",
+        "python"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "PY_INT_002",
+      "role": [
+        "Python Developer"
+      ],
+      "category": "introduction",
+      "question_text": "What interests you most about working with Python?",
+      "expected_answer_type": "open_ended",
+      "mandatory": false,
+      "is_knockout": false,
+      "allow_knockout_configuration": false,
+      "scoring_importance": "low",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "api",
+        "introduction",
+        "python"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "PY_EDU_001",
+      "role": [
+        "Python Developer"
+      ],
+      "category": "education",
+      "question_text": "What is your highest educational qualification, and what did you study?",
+      "expected_answer_type": "text",
+      "mandatory": true,
+      "is_knockout": false,
+      "allow_knockout_configuration": false,
+      "scoring_importance": "medium",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "degree",
+        "education",
+        "python"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "PY_EDU_002",
+      "role": [
+        "Python Developer"
+      ],
+      "category": "education",
+      "question_text": "Have you completed any coursework or projects related to Python or software development?",
+      "expected_answer_type": "text",
+      "mandatory": false,
+      "is_knockout": false,
+      "allow_knockout_configuration": false,
+      "scoring_importance": "medium",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "education",
+        "project",
+        "python"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "PY_EXP_001",
+      "role": [
+        "Python Developer"
+      ],
+      "category": "experience",
+      "question_text": "How much professional or internship experience do you have in Python development?",
+      "expected_answer_type": "number_years",
+      "mandatory": true,
+      "is_knockout": false,
+      "allow_knockout_configuration": true,
+      "scoring_importance": "high",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "experience",
+        "python"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "PY_EXP_002",
+      "role": [
+        "Python Developer"
+      ],
+      "category": "experience",
+      "question_text": "Can you describe one Python project you have worked on and your contribution to it?",
+      "expected_answer_type": "open_ended",
+      "mandatory": false,
+      "is_knockout": false,
+      "allow_knockout_configuration": true,
+      "scoring_importance": "medium",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "experience",
+        "project",
+        "python"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "PY_SKL_001",
+      "role": [
+        "Python Developer"
+      ],
+      "category": "technical",
+      "question_text": "How would you rate your practical experience with Python, and which Python frameworks have you used?",
+      "expected_answer_type": "text",
+      "mandatory": true,
+      "is_knockout": false,
+      "allow_knockout_configuration": true,
+      "scoring_importance": "high",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "frameworks",
+        "python",
+        "technical"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "PY_SKL_002",
+      "role": [
+        "Python Developer"
+      ],
+      "category": "technical",
+      "question_text": "Have you worked with databases, REST APIs, or automated testing in Python?",
+      "expected_answer_type": "text",
+      "mandatory": false,
+      "is_knockout": false,
+      "allow_knockout_configuration": true,
+      "scoring_importance": "medium",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "api",
+        "database",
+        "python",
+        "technical"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "PY_LOC_001",
+      "role": [
+        "Python Developer"
+      ],
+      "category": "location",
+      "question_text": "Where are you currently based, and are you willing to work from the job location?",
+      "expected_answer_type": "text",
+      "mandatory": true,
+      "is_knockout": false,
+      "allow_knockout_configuration": true,
+      "scoring_importance": "high",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "location",
+        "python"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "PY_LOC_002",
+      "role": [
+        "Python Developer"
+      ],
+      "category": "location",
+      "question_text": "Would you be open to relocating if the role requires it?",
+      "expected_answer_type": "boolean",
+      "mandatory": false,
+      "is_knockout": false,
+      "allow_knockout_configuration": true,
+      "scoring_importance": "medium",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "location",
+        "python",
+        "relocation"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "PY_SAL_001",
+      "role": [
+        "Python Developer"
+      ],
+      "category": "compensation",
+      "question_text": "What are your salary expectations for this position?",
+      "expected_answer_type": "salary_range",
+      "mandatory": true,
+      "is_knockout": false,
+      "allow_knockout_configuration": false,
+      "scoring_importance": "high",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "compensation",
+        "python"
+      ],
+      "language": "en",
+      "translations": {},
+      "salary_schema": {
+        "supported_currencies": [
+          "INR",
+          "USD",
+          "EUR",
+          "GBP"
+        ],
+        "supported_periods": [
+          "annual",
+          "monthly"
+        ],
+        "default_currency": "INR",
+        "default_period": "annual"
+      }
+    },
+    {
+      "question_id": "PY_SAL_002",
+      "role": [
+        "Python Developer"
+      ],
+      "category": "compensation",
+      "question_text": "Is your expected salary negotiable based on the role and overall compensation?",
+      "expected_answer_type": "boolean",
+      "mandatory": false,
+      "is_knockout": false,
+      "allow_knockout_configuration": false,
+      "scoring_importance": "low",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "compensation",
+        "python"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "PY_NOT_001",
+      "role": [
+        "Python Developer"
+      ],
+      "category": "availability",
+      "question_text": "What is your official contractual notice period duration (in days) in your current role?",
+      "expected_answer_type": "numeric",
+      "mandatory": true,
+      "is_knockout": false,
+      "allow_knockout_configuration": true,
+      "scoring_importance": "high",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "availability",
+        "notice_period",
+        "python"
+      ],
+      "language": "en",
+      "translations": {},
+      "unit": "days"
+    },
+    {
+      "question_id": "PY_NOT_002",
+      "role": [
+        "Python Developer"
+      ],
+      "category": "availability",
+      "question_text": "What is your earliest confirmed joining date if offered this Python Developer position?",
+      "expected_answer_type": "text",
+      "mandatory": false,
+      "is_knockout": false,
+      "allow_knockout_configuration": true,
+      "scoring_importance": "medium",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "availability",
+        "joining_date",
+        "python"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "SD_INT_001",
+      "role": [
+        "Software Developer"
+      ],
+      "category": "introduction",
+      "question_text": "Could you briefly introduce yourself and explain why you are interested in this Software Developer role?",
+      "expected_answer_type": "open_ended",
+      "mandatory": true,
+      "is_knockout": false,
+      "allow_knockout_configuration": false,
+      "scoring_importance": "low",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "api",
+        "introduction",
+        "software_engineering"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "SD_INT_002",
+      "role": [
+        "Software Developer"
+      ],
+      "category": "introduction",
+      "question_text": "Which area of software development are you most interested in?",
+      "expected_answer_type": "open_ended",
+      "mandatory": false,
+      "is_knockout": false,
+      "allow_knockout_configuration": false,
+      "scoring_importance": "low",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "api",
+        "introduction",
+        "software_engineering"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "SD_EDU_001",
+      "role": [
+        "Software Developer"
+      ],
+      "category": "education",
+      "question_text": "What is your highest educational qualification, and what was your field of study?",
+      "expected_answer_type": "text",
+      "mandatory": true,
+      "is_knockout": false,
+      "allow_knockout_configuration": false,
+      "scoring_importance": "medium",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "degree",
+        "education",
+        "software_engineering"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "SD_EDU_002",
+      "role": [
+        "Software Developer"
+      ],
+      "category": "education",
+      "question_text": "Have you completed any academic or personal projects related to software development?",
+      "expected_answer_type": "text",
+      "mandatory": false,
+      "is_knockout": false,
+      "allow_knockout_configuration": false,
+      "scoring_importance": "medium",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "education",
+        "project",
+        "software_engineering"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "SD_EXP_001",
+      "role": [
+        "Software Developer"
+      ],
+      "category": "experience",
+      "question_text": "How many years of professional, internship, or relevant project experience do you have in software development?",
+      "expected_answer_type": "number_years",
+      "mandatory": true,
+      "is_knockout": false,
+      "allow_knockout_configuration": true,
+      "scoring_importance": "high",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "experience",
+        "project",
+        "software_engineering"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "SD_EXP_002",
+      "role": [
+        "Software Developer"
+      ],
+      "category": "experience",
+      "question_text": "Which software product or application have you contributed to, and what was your role?",
+      "expected_answer_type": "open_ended",
+      "mandatory": false,
+      "is_knockout": false,
+      "allow_knockout_configuration": true,
+      "scoring_importance": "medium",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "experience",
+        "software_engineering"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "SD_SKL_001",
+      "role": [
+        "Software Developer"
+      ],
+      "category": "technical",
+      "question_text": "Which programming languages and development technologies have you used in practical projects?",
+      "expected_answer_type": "text",
+      "mandatory": true,
+      "is_knockout": false,
+      "allow_knockout_configuration": true,
+      "scoring_importance": "high",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "project",
+        "software_engineering",
+        "technical"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "SD_SKL_002",
+      "role": [
+        "Software Developer"
+      ],
+      "category": "technical",
+      "question_text": "Have you worked with version control, databases, APIs, or software testing tools?",
+      "expected_answer_type": "text",
+      "mandatory": false,
+      "is_knockout": false,
+      "allow_knockout_configuration": true,
+      "scoring_importance": "medium",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "api",
+        "database",
+        "software_engineering",
+        "technical"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "SD_LOC_001",
+      "role": [
+        "Software Developer"
+      ],
+      "category": "location",
+      "question_text": "Where are you currently located, and can you work from the job location?",
+      "expected_answer_type": "text",
+      "mandatory": true,
+      "is_knockout": false,
+      "allow_knockout_configuration": true,
+      "scoring_importance": "high",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "location",
+        "software_engineering"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "SD_LOC_002",
+      "role": [
+        "Software Developer"
+      ],
+      "category": "location",
+      "question_text": "Are you willing to relocate or work in a hybrid arrangement if required?",
+      "expected_answer_type": "boolean",
+      "mandatory": false,
+      "is_knockout": false,
+      "allow_knockout_configuration": true,
+      "scoring_importance": "medium",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "hybrid",
+        "location",
+        "relocation",
+        "software_engineering"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "SD_SAL_001",
+      "role": [
+        "Software Developer"
+      ],
+      "category": "compensation",
+      "question_text": "What is your expected salary range for this role?",
+      "expected_answer_type": "salary_range",
+      "mandatory": true,
+      "is_knockout": false,
+      "allow_knockout_configuration": false,
+      "scoring_importance": "high",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "compensation",
+        "software_engineering"
+      ],
+      "language": "en",
+      "translations": {},
+      "salary_schema": {
+        "supported_currencies": [
+          "INR",
+          "USD",
+          "EUR",
+          "GBP"
+        ],
+        "supported_periods": [
+          "annual",
+          "monthly"
+        ],
+        "default_currency": "INR",
+        "default_period": "annual"
+      }
+    },
+    {
+      "question_id": "SD_SAL_002",
+      "role": [
+        "Software Developer"
+      ],
+      "category": "compensation",
+      "question_text": "Would you be comfortable discussing the compensation package based on the responsibilities of the role?",
+      "expected_answer_type": "boolean",
+      "mandatory": false,
+      "is_knockout": false,
+      "allow_knockout_configuration": false,
+      "scoring_importance": "low",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "compensation",
+        "software_engineering"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "SD_NOT_001",
+      "role": [
+        "Software Developer"
+      ],
+      "category": "availability",
+      "question_text": "What is your contractual notice period duration (in days) before you can transition to this Software Developer role?",
+      "expected_answer_type": "numeric",
+      "mandatory": true,
+      "is_knockout": false,
+      "allow_knockout_configuration": true,
+      "scoring_importance": "high",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "availability",
+        "notice_period",
+        "software_engineering"
+      ],
+      "language": "en",
+      "translations": {},
+      "unit": "days"
+    },
+    {
+      "question_id": "SD_NOT_002",
+      "role": [
+        "Software Developer"
+      ],
+      "category": "availability",
+      "question_text": "What is your earliest confirmed joining date if selected for this Software Developer position?",
+      "expected_answer_type": "text",
+      "mandatory": false,
+      "is_knockout": false,
+      "allow_knockout_configuration": true,
+      "scoring_importance": "medium",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "availability",
+        "joining_date",
+        "software_engineering"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "AI_INT_001",
+      "role": [
+        "AI Engineer"
+      ],
+      "category": "introduction",
+      "question_text": "Could you introduce yourself and tell us what interests you about AI engineering?",
+      "expected_answer_type": "open_ended",
+      "mandatory": true,
+      "is_knockout": false,
+      "allow_knockout_configuration": false,
+      "scoring_importance": "low",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "ai_engineering",
+        "api",
+        "introduction"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "AI_INT_002",
+      "role": [
+        "AI Engineer"
+      ],
+      "category": "introduction",
+      "question_text": "Which area of AI are you most interested in, such as machine learning, NLP, or computer vision?",
+      "expected_answer_type": "open_ended",
+      "mandatory": false,
+      "is_knockout": false,
+      "allow_knockout_configuration": false,
+      "scoring_importance": "medium",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "ai_engineering",
+        "api",
+        "introduction"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "AI_EDU_001",
+      "role": [
+        "AI Engineer"
+      ],
+      "category": "education",
+      "question_text": "What is your highest educational qualification, and have you studied subjects related to AI or data science?",
+      "expected_answer_type": "text",
+      "mandatory": true,
+      "is_knockout": false,
+      "allow_knockout_configuration": false,
+      "scoring_importance": "medium",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "ai_engineering",
+        "degree",
+        "education"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "AI_EDU_002",
+      "role": [
+        "AI Engineer"
+      ],
+      "category": "education",
+      "question_text": "Have you completed any AI, machine learning, or data science certifications or academic projects?",
+      "expected_answer_type": "text",
+      "mandatory": false,
+      "is_knockout": false,
+      "allow_knockout_configuration": false,
+      "scoring_importance": "medium",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "ai_engineering",
+        "education",
+        "project"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "AI_EXP_001",
+      "role": [
+        "AI Engineer"
+      ],
+      "category": "experience",
+      "question_text": "How much professional, internship, or research experience do you have in AI or machine learning?",
+      "expected_answer_type": "number_years",
+      "mandatory": true,
+      "is_knockout": false,
+      "allow_knockout_configuration": true,
+      "scoring_importance": "high",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "ai_engineering",
+        "experience"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "AI_EXP_002",
+      "role": [
+        "AI Engineer"
+      ],
+      "category": "experience",
+      "question_text": "Can you describe an AI or machine learning project you contributed to and your specific responsibilities?",
+      "expected_answer_type": "open_ended",
+      "mandatory": false,
+      "is_knockout": false,
+      "allow_knockout_configuration": true,
+      "scoring_importance": "high",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "ai_engineering",
+        "experience",
+        "project"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "AI_SKL_001",
+      "role": [
+        "AI Engineer"
+      ],
+      "category": "technical",
+      "question_text": "Which programming languages, machine learning libraries, and AI frameworks have you used hands-on?",
+      "expected_answer_type": "text",
+      "mandatory": true,
+      "is_knockout": false,
+      "allow_knockout_configuration": true,
+      "scoring_importance": "high",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "ai_engineering",
+        "frameworks",
+        "technical"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "AI_SKL_002",
+      "role": [
+        "AI Engineer"
+      ],
+      "category": "technical",
+      "question_text": "Have you worked with model evaluation, data preprocessing, or deploying machine learning models?",
+      "expected_answer_type": "text",
+      "mandatory": false,
+      "is_knockout": false,
+      "allow_knockout_configuration": true,
+      "scoring_importance": "medium",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "ai_engineering",
+        "technical"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "AI_LOC_001",
+      "role": [
+        "AI Engineer"
+      ],
+      "category": "location",
+      "question_text": "Where are you currently based, and are you able to work from the job location?",
+      "expected_answer_type": "text",
+      "mandatory": true,
+      "is_knockout": false,
+      "allow_knockout_configuration": true,
+      "scoring_importance": "high",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "ai_engineering",
+        "location"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "AI_LOC_002",
+      "role": [
+        "AI Engineer"
+      ],
+      "category": "location",
+      "question_text": "Would you be willing to relocate if the position requires it?",
+      "expected_answer_type": "boolean",
+      "mandatory": false,
+      "is_knockout": false,
+      "allow_knockout_configuration": true,
+      "scoring_importance": "medium",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "ai_engineering",
+        "location",
+        "relocation"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "AI_SAL_001",
+      "role": [
+        "AI Engineer"
+      ],
+      "category": "compensation",
+      "question_text": "What salary range are you expecting for this AI Engineer position?",
+      "expected_answer_type": "salary_range",
+      "mandatory": true,
+      "is_knockout": false,
+      "allow_knockout_configuration": false,
+      "scoring_importance": "high",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "ai_engineering",
+        "compensation"
+      ],
+      "language": "en",
+      "translations": {},
+      "salary_schema": {
+        "supported_currencies": [
+          "INR",
+          "USD",
+          "EUR",
+          "GBP"
+        ],
+        "supported_periods": [
+          "annual",
+          "monthly"
+        ],
+        "default_currency": "INR",
+        "default_period": "annual"
+      }
+    },
+    {
+      "question_id": "AI_SAL_002",
+      "role": [
+        "AI Engineer"
+      ],
+      "category": "compensation",
+      "question_text": "Is there flexibility in your salary expectations depending on the role and total compensation?",
+      "expected_answer_type": "boolean",
+      "mandatory": false,
+      "is_knockout": false,
+      "allow_knockout_configuration": false,
+      "scoring_importance": "low",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "ai_engineering",
+        "compensation"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "AI_NOT_001",
+      "role": [
+        "AI Engineer"
+      ],
+      "category": "availability",
+      "question_text": "What is your contractual notice period duration (in days) with your current employer before joining as an AI Engineer?",
+      "expected_answer_type": "numeric",
+      "mandatory": true,
+      "is_knockout": false,
+      "allow_knockout_configuration": true,
+      "scoring_importance": "high",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "availability",
+        "notice_period",
+        "ai_engineering"
+      ],
+      "language": "en",
+      "translations": {},
+      "unit": "days"
+    },
+    {
+      "question_id": "AI_NOT_002",
+      "role": [
+        "AI Engineer"
+      ],
+      "category": "availability",
+      "question_text": "What is your earliest confirmed joining date if selected for this AI Engineer position?",
+      "expected_answer_type": "text",
+      "mandatory": false,
+      "is_knockout": false,
+      "allow_knockout_configuration": true,
+      "scoring_importance": "medium",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "availability",
+        "joining_date",
+        "ai_engineering"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "SCR_EXP_001",
+      "role": [
+        "Python Developer",
+        "Software Developer",
+        "AI Engineer"
+      ],
+      "category": "experience",
+      "question_text": "How many years of professional experience do you have developing backend services in Python?",
+      "expected_answer_type": "number_years",
+      "mandatory": true,
+      "is_knockout": false,
+      "allow_knockout_configuration": true,
+      "scoring_importance": "high",
+      "minimum_threshold": 1.0,
+      "options": [],
+      "tags": [
+        "ai_engineering",
+        "backend",
+        "experience",
+        "python",
+        "software_engineering"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "SCR_EXP_002",
+      "role": [
+        "General"
+      ],
+      "category": "experience",
+      "question_text": "Can you summarize your most significant project and the impact it delivered?",
+      "expected_answer_type": "open_ended",
+      "mandatory": false,
+      "is_knockout": false,
+      "allow_knockout_configuration": true,
+      "scoring_importance": "medium",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "experience",
+        "impact",
+        "project"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "SCR_TECH_001",
+      "role": [
+        "Python Developer",
+        "Software Developer"
+      ],
+      "category": "technical",
+      "question_text": "Which Python web frameworks have you used in production (e.g., FastAPI, Django, Flask)?",
+      "expected_answer_type": "multiple_choice",
+      "mandatory": false,
+      "is_knockout": false,
+      "allow_knockout_configuration": true,
+      "scoring_importance": "medium",
+      "minimum_threshold": null,
+      "options": [
+        "FastAPI",
+        "Django",
+        "Flask",
+        "None of these"
+      ],
+      "tags": [
+        "api",
+        "django",
+        "fastapi",
+        "frameworks",
+        "python",
+        "software_engineering",
+        "technical",
+        "web"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "SCR_TECH_002",
+      "role": [
+        "AI Engineer"
+      ],
+      "category": "technical",
+      "question_text": "Do you have hands-on experience training, fine-tuning, or deploying machine learning or LLM models in production?",
+      "expected_answer_type": "boolean",
+      "mandatory": false,
+      "is_knockout": false,
+      "allow_knockout_configuration": true,
+      "scoring_importance": "high",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "ai",
+        "ai_engineering",
+        "llm",
+        "machine_learning",
+        "technical"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "SCR_TECH_003",
+      "role": [
+        "Python Developer",
+        "Software Developer",
+        "AI Engineer"
+      ],
+      "category": "technical",
+      "question_text": "Are you comfortable writing SQL queries, handling transactions, and designing relational database schemas?",
+      "expected_answer_type": "boolean",
+      "mandatory": false,
+      "is_knockout": false,
+      "allow_knockout_configuration": true,
+      "scoring_importance": "high",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "ai_engineering",
+        "database",
+        "python",
+        "software_engineering",
+        "sql",
+        "technical"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "SCR_AVAIL_001",
+      "role": [
+        "General"
+      ],
+      "category": "availability",
+      "question_text": "What is your standard contractual notice period duration with your current employer (in days)?",
+      "expected_answer_type": "numeric",
+      "mandatory": true,
+      "is_knockout": false,
+      "allow_knockout_configuration": true,
+      "scoring_importance": "high",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "availability",
+        "notice_period"
+      ],
+      "language": "en",
+      "translations": {},
+      "unit": "days"
+    },
+    {
+      "question_id": "SCR_AVAIL_002",
+      "role": [
+        "General"
+      ],
+      "category": "availability",
+      "question_text": "Are you able to work the standard working hours required for this role?",
+      "expected_answer_type": "boolean",
+      "mandatory": true,
+      "is_knockout": false,
+      "allow_knockout_configuration": true,
+      "scoring_importance": "high",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "availability",
+        "work_hours"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "SCR_AUTH_001",
+      "role": [
+        "General"
+      ],
+      "category": "work_authorization",
+      "question_text": "Are you legally authorized to work in the country and location specified for this job?",
+      "expected_answer_type": "boolean",
+      "mandatory": false,
+      "is_knockout": false,
+      "allow_knockout_configuration": true,
+      "scoring_importance": "high",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "work_authorization",
+        "legal_eligibility"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "SCR_COMP_001",
+      "role": [
+        "General"
+      ],
+      "category": "compensation",
+      "question_text": "What is your target compensation expectation for this role?",
+      "expected_answer_type": "salary_range",
+      "mandatory": false,
+      "is_knockout": false,
+      "allow_knockout_configuration": false,
+      "scoring_importance": "high",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "compensation",
+        "salary_range"
+      ],
+      "language": "en",
+      "translations": {},
+      "salary_schema": {
+        "supported_currencies": [
+          "INR",
+          "USD",
+          "EUR",
+          "GBP"
+        ],
+        "supported_periods": [
+          "annual",
+          "monthly"
+        ],
+        "default_currency": "INR",
+        "default_period": "annual"
+      }
+    },
+    {
+      "question_id": "SCR_BEH_001",
+      "role": [
+        "General"
+      ],
+      "category": "behavioral",
+      "question_text": "Describe a situation where you had a disagreement with a team member or stakeholder. How did you resolve it?",
+      "expected_answer_type": "open_ended",
+      "mandatory": false,
+      "is_knockout": false,
+      "allow_knockout_configuration": false,
+      "scoring_importance": "medium",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "behavioral",
+        "collaboration",
+        "conflict_resolution"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "SCR_HR_001",
+      "role": [
+        "HR Executive",
+        "HR Business Partner"
+      ],
+      "category": "technical",
+      "question_text": "Which Applicant Tracking Systems (ATS) and HRMS tools have you actively managed?",
+      "expected_answer_type": "text",
+      "mandatory": false,
+      "is_knockout": false,
+      "allow_knockout_configuration": true,
+      "scoring_importance": "medium",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "ats",
+        "hrms",
+        "human_resources",
+        "recruitment",
+        "technical"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "SCR_AVAIL_003",
+      "role": [
+        "General"
+      ],
+      "category": "availability",
+      "question_text": "What is your earliest confirmed joining date if an employment offer is extended?",
+      "expected_answer_type": "text",
+      "mandatory": true,
+      "is_knockout": false,
+      "allow_knockout_configuration": true,
+      "scoring_importance": "high",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "availability",
+        "joining_date"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "SCR_AUTH_002",
+      "role": [
+        "General"
+      ],
+      "category": "work_authorization",
+      "question_text": "Will you now or in the future require employer visa sponsorship to maintain employment eligibility?",
+      "expected_answer_type": "boolean",
+      "mandatory": true,
+      "is_knockout": false,
+      "allow_knockout_configuration": true,
+      "scoring_importance": "high",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "work_authorization",
+        "visa_sponsorship"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "HRE_REC_001",
+      "role": [
+        "HR Executive"
+      ],
+      "category": "technical",
+      "question_text": "How many full recruitment lifecycles or requisitions do you typically manage concurrently from candidate sourcing through offer rollout?",
+      "expected_answer_type": "numeric",
+      "mandatory": true,
+      "is_knockout": false,
+      "allow_knockout_configuration": true,
+      "scoring_importance": "high",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "recruitment",
+        "sourcing",
+        "pipeline_management",
+        "human_resources",
+        "technical"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "HRE_REC_002",
+      "role": [
+        "HR Executive"
+      ],
+      "category": "technical",
+      "question_text": "Which primary sourcing channels (e.g., LinkedIn Recruiter, job portals, campus recruitment, referrals) do you leverage for tech and non-tech hiring?",
+      "expected_answer_type": "multiple_choice",
+      "mandatory": true,
+      "is_knockout": false,
+      "allow_knockout_configuration": false,
+      "scoring_importance": "medium",
+      "minimum_threshold": null,
+      "options": [
+        "LinkedIn Recruiter & Talent Insights",
+        "Naukri, Indeed, or Job Portals",
+        "Campus Placement & Early Careers",
+        "Employee Referral Networks",
+        "Direct Sourcing & Inbound Applications"
+      ],
+      "tags": [
+        "recruitment",
+        "sourcing_channels",
+        "human_resources",
+        "technical"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "HRE_ONB_001",
+      "role": [
+        "HR Executive"
+      ],
+      "category": "technical",
+      "question_text": "Can you walk us through the onboarding process you manage, including pre-joining engagement, document verification, and orientation?",
+      "expected_answer_type": "open_ended",
+      "mandatory": true,
+      "is_knockout": false,
+      "allow_knockout_configuration": false,
+      "scoring_importance": "high",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "onboarding",
+        "new_hire_orientation",
+        "bgv",
+        "human_resources",
+        "technical"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "HRE_REL_001",
+      "role": [
+        "HR Executive"
+      ],
+      "category": "behavioral",
+      "question_text": "How do you handle day-to-day employee queries, policy clarifications, and attendance or leave disputes to maintain a positive workplace climate?",
+      "expected_answer_type": "open_ended",
+      "mandatory": false,
+      "is_knockout": false,
+      "allow_knockout_configuration": false,
+      "scoring_importance": "medium",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "employee_relations",
+        "grievance_handling",
+        "human_resources",
+        "behavioral"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "HRBP_STRAT_001",
+      "role": [
+        "HR Business Partner"
+      ],
+      "category": "technical",
+      "question_text": "How have you partnered with senior business leaders to translate departmental business goals into actionable strategic HR initiatives?",
+      "expected_answer_type": "open_ended",
+      "mandatory": true,
+      "is_knockout": false,
+      "allow_knockout_configuration": false,
+      "scoring_importance": "high",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "strategic_hr",
+        "business_partnering",
+        "leadership",
+        "human_resources",
+        "technical"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "HRBP_WFP_001",
+      "role": [
+        "HR Business Partner"
+      ],
+      "category": "technical",
+      "question_text": "Describe your methodology for organizational workforce planning, capacity forecasting, and competency gap identification across growing business units.",
+      "expected_answer_type": "open_ended",
+      "mandatory": true,
+      "is_knockout": false,
+      "allow_knockout_configuration": false,
+      "scoring_importance": "high",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "workforce_planning",
+        "capacity_forecasting",
+        "skill_gap_analysis",
+        "human_resources",
+        "technical"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "HRBP_TLM_001",
+      "role": [
+        "HR Business Partner"
+      ],
+      "category": "technical",
+      "question_text": "How do you design, facilitate, and govern performance appraisal calibration sessions, high-potential talent identification, and succession plans?",
+      "expected_answer_type": "open_ended",
+      "mandatory": true,
+      "is_knockout": false,
+      "allow_knockout_configuration": false,
+      "scoring_importance": "high",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "talent_management",
+        "performance_calibration",
+        "succession_planning",
+        "human_resources",
+        "technical"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "HRBP_STK_001",
+      "role": [
+        "HR Business Partner"
+      ],
+      "category": "behavioral",
+      "question_text": "Describe a scenario where key business stakeholders pushed back against a critical HR policy or organizational restructuring. How did you influence and align them?",
+      "expected_answer_type": "open_ended",
+      "mandatory": true,
+      "is_knockout": false,
+      "allow_knockout_configuration": false,
+      "scoring_importance": "high",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "stakeholder_management",
+        "change_management",
+        "executive_influence",
+        "human_resources",
+        "behavioral"
+      ],
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "question_id": "HRBP_REL_001",
+      "role": [
+        "HR Business Partner"
+      ],
+      "category": "behavioral",
+      "question_text": "How have you conducted complex employee relations investigations (e.g. workplace ethics, harassment, or severe conflict) while preserving fairness and compliance?",
+      "expected_answer_type": "open_ended",
+      "mandatory": true,
+      "is_knockout": false,
+      "allow_knockout_configuration": false,
+      "scoring_importance": "high",
+      "minimum_threshold": null,
+      "options": [],
+      "tags": [
+        "employee_relations",
+        "conflict_resolution",
+        "ethics_investigation",
+        "compliance",
+        "human_resources",
+        "behavioral"
+      ],
+      "language": "en",
+      "translations": {}
+    }
+  ],
+  "shared_question_policy": "Questions with role 'General' are universal shared questions. When selecting screening questions for any specific role, the ATS merges role-specific questions with 'General' questions. General questions are not duplicated under individual role lists in this dataset.",
+  "salary_schema_specification": {
+    "expected_answer_type": "salary_range",
+    "structure": {
+      "currency": "Currency code (e.g. INR, USD, EUR; default INR)",
+      "period": "Comp duration (annual or monthly; default annual)",
+      "minimum_amount": "Minimum expected salary figure",
+      "maximum_amount": "Maximum expected salary figure"
+    }
+  }
+}

@@ -16,3 +16,5 @@ python-dotenv==1.2.3
 # Testing
 pytest==9.1.1
 httpx
+
+jsonschema>=4.23,<5

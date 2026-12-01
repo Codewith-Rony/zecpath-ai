@@ -1,0 +1,60 @@
+
+{
+  "Python Developer": {
+    "minimum_ats_score": 60,
+    "mandatory_skills": [
+      "Python",
+      "SQL",
+      "Git"
+    ],
+    "experience": {
+      "minimum_years": 0,
+      "maximum_years": 2
+    },
+    "location": {
+      "required": false,
+      "allowed_locations": []
+    },
+    "availability": {
+      "required": false
+    }
+  },
+  "Software Developer": {
+    "minimum_ats_score": 65,
+    "mandatory_skills": [
+      "Python",
+      "JavaScript",
+      "Git"
+    ],
+    "experience": {
+      "minimum_years": 0,
+      "maximum_years": 3
+    },
+    "location": {
+      "required": false,
+      "allowed_locations": []
+    },
+    "availability": {
+      "required": false
+    }
+  },
+  "AI Engineer": {
+    "minimum_ats_score": 70,
+    "mandatory_skills": [
+      "Python",
+      "Machine Learning",
+      "SQL"
+    ],
+    "experience": {
+      "minimum_years": 0,
+      "maximum_years": 3
+    },
+    "location": {
+      "required": false,
+      "allowed_locations": []
+    },
+    "availability": {
+      "required": false
+    }
+  }
+}

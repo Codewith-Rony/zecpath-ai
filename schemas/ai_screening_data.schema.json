@@ -1,0 +1,212 @@
+
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://zecpath.ai/schemas/ai_screening_data.schema.json",
+  "title": "Zecpath AI Screening Session",
+  "description": "Structured representation of a complete AI-led candidate screening session.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "session_id",
+    "candidate_id",
+    "job_id",
+    "job_role",
+    "status",
+    "language",
+    "created_at",
+    "question_interactions",
+    "transcript_entry_ids"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "session_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "candidate_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "job_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "job_role": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "created",
+        "in_progress",
+        "completed",
+        "abandoned",
+        "failed"
+      ]
+    },
+    "language": {
+      "type": "string",
+      "pattern": "^[a-z]{2,3}(-[A-Za-z0-9]{2,8})*$"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "started_at": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "ended_at": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "updated_at": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "question_interactions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/question_interaction"
+      }
+    },
+    "transcript_entry_ids": {
+      "type": "array",
+      "description": "All transcript entry IDs belonging to this session, in conversation order.",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    }
+  },
+  "$defs": {
+    "question_interaction": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "interaction_id",
+        "question_id",
+        "question_text_snapshot",
+        "category",
+        "sequence_number",
+        "mandatory",
+        "status",
+        "transcript_ids",
+        "structured_answer"
+      ],
+      "properties": {
+        "interaction_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "question_id": {
+          "type": "string",
+          "minLength": 1,
+          "description": "References the question_id from the Day 22 question bank."
+        },
+        "question_text_snapshot": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The exact question wording used during this session."
+        },
+        "category": {
+          "type": "string",
+          "enum": [
+            "introduction",
+            "education",
+            "experience",
+            "technical",
+            "location",
+            "compensation",
+            "availability",
+            "behavioral",
+            "work_authorization"
+          ]
+        },
+        "sequence_number": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "mandatory": {
+          "type": "boolean"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "pending",
+            "asked",
+            "answered",
+            "skipped",
+            "failed"
+          ]
+        },
+        "asked_at": {
+          "type": ["string", "null"],
+          "format": "date-time"
+        },
+        "answered_at": {
+          "type": ["string", "null"],
+          "format": "date-time"
+        },
+        "transcript_ids": {
+          "type": "array",
+          "description": "References to transcript entries associated with this question and answer.",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "structured_answer": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "extraction_status",
+            "value",
+            "confidence",
+            "model"
+          ],
+          "properties": {
+            "extraction_status": {
+              "type": "string",
+              "enum": [
+                "not_started",
+                "completed",
+                "failed",
+                "not_applicable"
+              ]
+            },
+            "value": {
+              "description": "Machine-readable answer extracted from the candidate's response. Its shape depends on the expected answer type.",
+              "type": [
+                "string",
+                "number",
+                "integer",
+                "boolean",
+                "array",
+                "object",
+                "null"
+              ]
+            },
+            "confidence": {
+              "type": ["number", "null"],
+              "minimum": 0,
+              "maximum": 1,
+              "description": "Confidence of AI answer extraction, not speech recognition."
+            },
+            "model": {
+              "type": ["string", "null"],
+              "description": "Identifier of the model used for answer extraction."
+            }
+          }
+        }
+      }
+    }
+  }
+}

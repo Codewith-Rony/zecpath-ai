@@ -1,0 +1,57 @@
+{
+  "session_id": "SES_000001",
+  "entries": [
+    {
+      "transcript_id": "TRN_000001",
+      "session_id": "SES_000001",
+      "candidate_id": "CAN_000001",
+      "job_id": "JOB_000001",
+      "question_id": "PY_INT_001",
+      "speaker": "ai_interviewer",
+      "message_type": "question",
+      "transcript": {
+        "raw_text": "Could you briefly introduce yourself and describe your interest in the Python Developer role?",
+        "normalized_text": "Could you briefly introduce yourself and describe your interest in the Python Developer role?",
+        "language": "en-IN"
+      },
+      "timestamp": {
+        "recorded_at": "2026-11-19T09:30:14.000Z",
+        "started_at": "2026-11-19T09:30:10.000Z",
+        "ended_at": "2026-11-19T09:30:14.000Z"
+      },
+      "confidence": {
+        "score": null,
+        "source": "unknown",
+        "model": null
+      },
+      "sequence_number": 1,
+      "audio_reference": null
+    },
+    {
+      "transcript_id": "TRN_000002",
+      "session_id": "SES_000001",
+      "candidate_id": "CAN_000001",
+      "job_id": "JOB_000001",
+      "question_id": "PY_INT_001",
+      "speaker": "candidate",
+      "message_type": "answer",
+      "transcript": {
+        "raw_text": "I have two years experience in Python and I have worked on API development.",
+        "normalized_text": "I have two years of experience in Python and have worked on API development.",
+        "language": "en-IN"
+      },
+      "timestamp": {
+        "recorded_at": "2026-11-19T09:30:23.000Z",
+        "started_at": "2026-11-19T09:30:15.000Z",
+        "ended_at": "2026-11-19T09:30:22.000Z"
+      },
+      "confidence": {
+        "score": 0.96,
+        "source": "speech_recognition",
+        "model": "example-asr-model"
+      },
+      "sequence_number": 2,
+      "audio_reference": "private-audio://screenings/SES_000001/TRN_000002"
+    }
+  ]
+}

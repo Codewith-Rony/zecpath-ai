@@ -1,0 +1,249 @@
+{
+  "version": "1.3.0",
+  "description": "Canonical category taxonomy, scoring weights, knockout permissions, and role mappings for Zecpath AI HR screening.",
+  "weight_normalization": {
+    "policy": "pro_rata_redistribution",
+    "description": "When a category is not applicable or non-scored (default_weight 0.0 or excluded for a job), active scored category weights are renormalized to sum to 1.0 using: normalized_weight = default_weight / sum(active_scored_weights)."
+  },
+  "knockout_policy": {
+    "category_level_rule": "Category-level allow_knockout indicates that questions in this category are permitted to act as knockouts if explicitly configured by the recruiter. Enabling allow_knockout on a category NEVER automatically rejects a candidate."
+  },
+  "categories": {
+    "introduction": {
+      "display_name": "Candidate Introduction & Background",
+      "description": "Ice-breaker, self-introduction, and general motivation for applying",
+      "default_weight": 0.0,
+      "scored": false,
+      "allow_knockout": false
+    },
+    "education": {
+      "display_name": "Education & Academic Credentials",
+      "description": "Highest qualification, field of study, relevant coursework, and academic credentials",
+      "default_weight": 0.0,
+      "scored": false,
+      "allow_knockout": false
+    },
+    "experience": {
+      "display_name": "Professional Experience",
+      "description": "Evaluation of candidate tenure, domain history, and project responsibilities",
+      "default_weight": 0.25,
+      "scored": true,
+      "allow_knockout": true
+    },
+    "technical": {
+      "display_name": "Technical & Hard Skills",
+      "description": "Validation of languages, frameworks, databases, and tooling expertise",
+      "default_weight": 0.35,
+      "scored": true,
+      "allow_knockout": true
+    },
+    "location": {
+      "display_name": "Location & Relocation",
+      "description": "Current physical location, willingness to relocate, and commute/hybrid readiness",
+      "default_weight": 0.0,
+      "scored": false,
+      "allow_knockout": true
+    },
+    "work_authorization": {
+      "display_name": "Work Authorization & Legal Eligibility",
+      "description": "Verification of right-to-work, visa status, and sponsorship prerequisites",
+      "default_weight": 0.1,
+      "scored": true,
+      "allow_knockout": true
+    },
+    "availability": {
+      "display_name": "Notice Period & Availability",
+      "description": "Notice period duration, earliest start date, and schedule readiness",
+      "default_weight": 0.1,
+      "scored": true,
+      "allow_knockout": true
+    },
+    "compensation": {
+      "display_name": "Compensation Alignment",
+      "description": "Alignment between candidate salary expectations and allocated budget",
+      "default_weight": 0.1,
+      "scored": true,
+      "allow_knockout": false
+    },
+    "behavioral": {
+      "display_name": "Behavioral & Cultural Competency",
+      "description": "Assessment of teamwork, communication, accountability, and conflict resolution",
+      "default_weight": 0.1,
+      "scored": true,
+      "allow_knockout": false
+    }
+  },
+  "role_mappings": {
+    "Python Developer": {
+      "mandatory_categories": [
+        "work_authorization",
+        "experience",
+        "technical",
+        "availability"
+      ],
+      "recommended_categories": [
+        "location",
+        "compensation",
+        "behavioral"
+      ],
+      "informational_categories": [
+        "introduction",
+        "education"
+      ],
+      "primary_skills": [
+        "Python",
+        "FastAPI",
+        "Django",
+        "SQL",
+        "Git"
+      ]
+    },
+    "Software Developer": {
+      "mandatory_categories": [
+        "work_authorization",
+        "experience",
+        "technical",
+        "availability"
+      ],
+      "recommended_categories": [
+        "location",
+        "compensation",
+        "behavioral"
+      ],
+      "informational_categories": [
+        "introduction",
+        "education"
+      ],
+      "primary_skills": [
+        "Python",
+        "JavaScript",
+        "SQL",
+        "Git"
+      ]
+    },
+    "AI Engineer": {
+      "mandatory_categories": [
+        "work_authorization",
+        "experience",
+        "technical",
+        "availability"
+      ],
+      "recommended_categories": [
+        "location",
+        "compensation",
+        "behavioral"
+      ],
+      "informational_categories": [
+        "introduction",
+        "education"
+      ],
+      "primary_skills": [
+        "Python",
+        "Machine Learning",
+        "PyTorch",
+        "SQL"
+      ]
+    },
+    "HR Executive": {
+      "mandatory_categories": [
+        "work_authorization",
+        "experience",
+        "technical",
+        "availability"
+      ],
+      "recommended_categories": [
+        "location",
+        "compensation",
+        "behavioral"
+      ],
+      "informational_categories": [
+        "introduction",
+        "education"
+      ],
+      "primary_skills": [
+        "Recruitment",
+        "HRMS",
+        "Onboarding",
+        "Screening"
+      ]
+    },
+    "HR Business Partner": {
+      "mandatory_categories": [
+        "work_authorization",
+        "experience",
+        "technical",
+        "availability"
+      ],
+      "recommended_categories": [
+        "location",
+        "compensation",
+        "behavioral"
+      ],
+      "informational_categories": [
+        "introduction",
+        "education"
+      ],
+      "primary_skills": [
+        "Strategic HR",
+        "Talent Management",
+        "Employee Relations",
+        "Organizational Design",
+        "HRMS"
+      ]
+    },
+    "General": {
+      "mandatory_categories": [
+        "work_authorization",
+        "availability"
+      ],
+      "recommended_categories": [
+        "experience",
+        "location",
+        "compensation",
+        "behavioral"
+      ],
+      "informational_categories": [
+        "introduction",
+        "education"
+      ],
+      "primary_skills": []
+    }
+  },
+  "shared_question_policy": {
+    "policy_name": "general_role_shared_pool",
+    "description": "Questions designated with role 'General' function as a shared baseline pool across all specific job roles. When composing screening assessments for any specific role (e.g., Python Developer, HR Business Partner), the selection engine aggregates the role-specific questions with the 'General' questions. General questions must never be duplicated into role-specific records in the dataset."
+  },
+  "salary_response_schema": {
+    "description": "Standardized schema for all salary_range and compensation responses",
+    "schema": {
+      "currency": {
+        "type": "string",
+        "allowed_currencies": [
+          "INR",
+          "USD",
+          "EUR",
+          "GBP",
+          "CAD",
+          "AUD"
+        ],
+        "default": "INR"
+      },
+      "period": {
+        "type": "string",
+        "allowed_periods": [
+          "annual",
+          "monthly"
+        ],
+        "default": "annual"
+      },
+      "minimum_amount": {
+        "type": "numeric",
+        "description": "Lower bound of salary range"
+      },
+      "maximum_amount": {
+        "type": "numeric",
+        "description": "Upper bound of salary range"
+      }
+    }
+  }
+}
