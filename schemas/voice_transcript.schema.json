@@ -122,6 +122,23 @@
     "audio_reference": {
       "type": ["string", "null"],
       "description": "Optional secure storage reference for the audio segment. Do not embed raw audio or public URLs in this record."
-    }
+    },
+"is_partial": {
+  "type": "boolean",
+  "default": false
+},
+"silence_ranges": {
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["start", "end", "duration"],
+    "properties": {
+      "start": {"type": "number", "minimum": 0},
+      "end": {"type": "number", "minimum": 0},
+      "duration": {"type": "number", "minimum": 0}
+    },
+    "additionalProperties": false
   }
 }
+  }
+}   
