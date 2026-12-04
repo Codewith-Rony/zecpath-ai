@@ -1,0 +1,21 @@
+
+{
+  "answer_id": "ANS001",
+  "question_id": "Q001",
+  "original_answer": "I mainly work with Python and JavaScript. I've also used Java during college.",
+  "intent": "skills",
+  "entities": {
+    "skills": [
+      "Python",
+      "JavaScript",
+      "Java"
+    ],
+    "experience": [],
+    "availability": null,
+    "salary_expectation": null
+  },
+  "answer_status": "valid",
+  "is_off_topic": false,
+  "missing_information": [],
+  "confidence": 0.95
+}
